@@ -1,5 +1,8 @@
 <img src="samcejko.png" alt="banner" />
-## hi i'm Samcejko!
+<h1>## hi i'm Samcejko! ##</h1>
+<br>
+and
+<br>
 who is me?
 <br>
 i'm a bad coder that's learning php html sql and css
