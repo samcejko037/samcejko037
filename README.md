@@ -1,3 +1,4 @@
+<img src="samcejko.png" alt="banner" />
 ## hi i'm Samcejko!
 who is me?
 <br>
