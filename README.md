@@ -1,6 +1,5 @@
 <img src="samcejko.png" alt="banner" />
 <h1>## hi i'm Samcejko! ##</h1>
-<br>
 and
 <br>
 who is me?
